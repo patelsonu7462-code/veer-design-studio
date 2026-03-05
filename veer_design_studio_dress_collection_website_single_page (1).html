@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veer Design Studio | Diamond Georget Dress Collection</title>
+  <meta name="description" content="Diamond Georget Dress Collection by Veer Design Studio. ₹1499/piece. Sizes XS–XXXL. COD available in Gujarat. 7 Days Exchange. DM/WhatsApp to book." />
+  <style>
+    :root{
+      --bg:#faf7f2;
+      --card:#ffffff;
+      --text:#1b1b1b;
+      --muted:#6b6b6b;
+      --brand:#1b1b1b;
+      --accent:#b08d57; /* luxury gold */
+      --border:rgba(0,0,0,.10);
+      --shadow:0 12px 30px rgba(0,0,0,.08);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      color:var(--text);
+      background: radial-gradient(1200px 700px at 20% -10%, rgba(176,141,87,.16), transparent 60%),
+                  radial-gradient(900px 600px at 95% 10%, rgba(0,0,0,.08), transparent 55%),
+                  var(--bg);
+    }
+    a{color:inherit; text-decoration:none}
+    .container{max-width:1120px; margin:0 auto; padding:0 18px;}
+
+    /* Header */
+    header{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(250,247,242,.72);
+      border-bottom:1px solid var(--border);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0;
+      gap:12px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px;
+      font-weight:700; letter-spacing:.6px;
+    }
+    .mark{
+      width:34px; height:34px; border:1.5px solid var(--text);
+      transform: rotate(45deg);
+      border-radius:6px;
+      display:grid; place-items:center;
+    }
+    .mark::after{
+      content:""; width:14px; height:14px; border:1.5px solid var(--accent);
+      border-radius:4px;
+      display:block;
+      transform: rotate(0deg);
+    }
+    .navlinks{display:flex; gap:14px; flex-wrap:wrap; align-items:center; justify-content:flex-end;}
+    .chip{
+      padding:9px 12px; border:1px solid var(--border); border-radius:999px;
+      background: rgba(255,255,255,.7);
+      font-size:14px;
+    }
+    .chip:hover{border-color: rgba(0,0,0,.22)}
+    .cta{
+      padding:10px 14px; border-radius:999px;
+      background: var(--text);
+      color:#fff;
+      border:1px solid var(--text);
+      font-weight:600;
+      font-size:14px;
+    }
+    .cta:hover{opacity:.92}
+
+    /* Hero */
+    .hero{padding:34px 0 14px;}
+    .hero-grid{display:grid; grid-template-columns: 1.15fr .85fr; gap:18px; align-items:stretch;}
+    .hero-card{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.75);
+      border-radius: calc(var(--radius) + 6px);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .hero-left{padding:24px; display:flex; flex-direction:column; gap:14px;}
+    .kicker{
+      display:inline-flex; align-items:center; gap:8px;
+      color:var(--muted);
+      font-size:13px;
+      letter-spacing:.4px;
+      text-transform:uppercase;
+    }
+    .dot{width:7px; height:7px; background:var(--accent); border-radius:999px;}
+    h1{margin:0; font-size:40px; line-height:1.05; letter-spacing:-.8px;}
+    .sub{margin:0; color:var(--muted); font-size:16px; line-height:1.55;}
+    .badges{display:flex; flex-wrap:wrap; gap:10px; margin-top:6px;}
+    .badge{padding:10px 12px; border-radius:999px; background: rgba(176,141,87,.10); border:1px solid rgba(176,141,87,.28); font-size:14px;}
+    .hero-actions{display:flex; gap:10px; flex-wrap:wrap; margin-top:10px;}
+    .btn{
+      padding:12px 14px; border-radius:12px; border:1px solid var(--border);
+      background:#fff; font-weight:650; font-size:14px; cursor:pointer;
+    }
+    .btn.primary{background: var(--accent); border-color: rgba(176,141,87,.65); color:#fff;}
+    .btn.primary:hover{filter:brightness(.98)}
+    .btn:hover{border-color: rgba(0,0,0,.22)}
+
+    .hero-right{display:flex; flex-direction:column;}
+    .hero-photo{
+      height:100%; min-height:280px;
+      background:
+        linear-gradient(180deg, rgba(0,0,0,.00), rgba(0,0,0,.28)),
+        url('hero.jpg');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:flex-end;
+      padding:18px;
+      color:#fff;
+    }
+    .hero-photo small{opacity:.9}
+
+    /* Section */
+    section{padding:22px 0;}
+    .section-head{display:flex; align-items:flex-end; justify-content:space-between; gap:14px; flex-wrap:wrap; margin-bottom:14px;}
+    .section-head h2{margin:0; font-size:24px; letter-spacing:-.4px;}
+    .section-head p{margin:0; color:var(--muted)}
+
+    /* Grid */
+    .grid{display:grid; grid-template-columns: repeat(3, 1fr); gap:14px;}
+    .card{
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.78);
+      box-shadow: 0 10px 24px rgba(0,0,0,.06);
+      overflow:hidden;
+    }
+    .thumb{
+      aspect-ratio: 4/5;
+      background:#eae6dd;
+      background-size:cover;
+      background-position:center;
+    }
+    .card-body{padding:12px 12px 14px; display:flex; flex-direction:column; gap:10px;}
+    .row{display:flex; align-items:center; justify-content:space-between; gap:10px;}
+    .title{font-weight:750; letter-spacing:.2px;}
+    .price{font-weight:800; color:var(--accent)}
+    .meta{color:var(--muted); font-size:13px; line-height:1.4;}
+    .card-actions{display:flex; gap:10px; flex-wrap:wrap;}
+    .mini{
+      padding:10px 12px; border-radius:12px; border:1px solid var(--border);
+      background:#fff; font-weight:650; font-size:14px; cursor:pointer;
+      flex:1;
+      min-width:140px;
+    }
+    .mini.primary{background: var(--text); color:#fff; border-color: var(--text)}
+
+    /* Info cards */
+    .info{display:grid; grid-template-columns: repeat(3, 1fr); gap:14px;}
+    .info .ibox{
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.70);
+      padding:14px;
+      box-shadow: 0 10px 24px rgba(0,0,0,.05);
+    }
+    .ibox b{display:block; margin-bottom:6px}
+    .ibox p{margin:0; color:var(--muted); line-height:1.55}
+
+    /* Size chart */
+    .modal{
+      position:fixed; inset:0; background: rgba(0,0,0,.55);
+      display:none; align-items:center; justify-content:center; padding:18px;
+      z-index:999;
+    }
+    .modal.open{display:flex;}
+    .modal-card{
+      width:min(920px, 100%);
+      background:#fff;
+      border-radius: 18px;
+      overflow:hidden;
+      box-shadow: 0 18px 50px rgba(0,0,0,.25);
+      border:1px solid rgba(255,255,255,.35);
+    }
+    .modal-head{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 16px;
+      border-bottom:1px solid var(--border);
+      background: linear-gradient(180deg, rgba(176,141,87,.12), transparent);
+    }
+    .modal-head h3{margin:0; font-size:16px; letter-spacing:.2px;}
+    .close{border:1px solid var(--border); background:#fff; border-radius:12px; padding:8px 10px; cursor:pointer;}
+    .modal-body{padding:14px 16px 18px;}
+    .table-wrap{overflow:auto; border:1px solid var(--border); border-radius:14px;}
+    table{border-collapse:collapse; width:100%; min-width:640px; font-size:14px;}
+    th, td{padding:12px 10px; border-bottom:1px solid var(--border); text-align:center;}
+    th{background: rgba(0,0,0,.03); font-weight:800}
+    tr:last-child td{border-bottom:none;}
+    .note{margin:12px 0 0; color:var(--muted); line-height:1.55; font-size:13px;}
+
+    /* Footer */
+    footer{padding:26px 0 34px; color:var(--muted);}
+    .footerbox{
+      border-top:1px solid var(--border);
+      padding-top:16px;
+      display:flex; align-items:center; justify-content:space-between;
+      gap:12px; flex-wrap:wrap;
+    }
+
+    /* Responsive */
+    @media (max-width: 920px){
+      .hero-grid{grid-template-columns:1fr;}
+      h1{font-size:34px;}
+      .grid{grid-template-columns: repeat(2, 1fr);}
+      .info{grid-template-columns:1fr;}
+    }
+    @media (max-width: 520px){
+      .grid{grid-template-columns: 1fr;}
+      h1{font-size:30px;}
+      .navlinks{gap:10px;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="#top" aria-label="Veer Design Studio">
+          <span class="mark" aria-hidden="true"></span>
+          <span>VEER DESIGN STUDIO</span>
+        </a>
+        <div class="navlinks">
+          <a class="chip" href="#collection">Collection</a>
+          <button class="chip" onclick="openSizeChart()">Size Chart</button>
+          <a class="chip" href="#policies">COD & Exchange</a>
+          <a class="cta" id="whatsNav" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-card hero-left">
+          <div class="kicker"><span class="dot"></span> New Drop • Premium Diamond Georget</div>
+          <h1>Diamond Georget Dress Collection</h1>
+          <p class="sub">6 signature styles crafted for a premium fall & flow. Sizes XS–XXXL. Book via DM/WhatsApp.</p>
+
+          <div class="badges">
+            <div class="badge">₹1499 / Piece</div>
+            <div class="badge">COD Available (Gujarat)</div>
+            <div class="badge">7 Days Exchange</div>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#collection">View 6 Designs</a>
+            <button class="btn" onclick="openSizeChart()">Open Size Chart</button>
+            <a class="btn" id="whatsHero" href="#" target="_blank" rel="noopener">Book on WhatsApp</a>
+          </div>
+
+          <p class="meta" style="margin:0">Contact: <b style="color:var(--text)">8140069004</b> • Price includes piece only.</p>
+        </div>
+
+        <div class="hero-card hero-right">
+          <div class="hero-photo">
+            <div>
+              <div style="font-weight:800; letter-spacing:.3px">6 Designs • Ready to Ship</div>
+              <small>Replace <b>hero.jpg</b> with your best model image</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collection">
+      <div class="section-head">
+        <div>
+          <h2>6 Designs</h2>
+          <p>Tap “Book Now” and select design + size.</p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap">
+          <button class="btn" onclick="setAllPrice(1499)">₹1499 / Piece</button>
+          <button class="btn" onclick="openSizeChart()">Size Chart</button>
+        </div>
+      </div>
+
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <section id="policies">
+      <div class="section-head">
+        <div>
+          <h2>COD & Exchange</h2>
+          <p>Simple, clear buying rules for customers.</p>
+        </div>
+      </div>
+
+      <div class="info">
+        <div class="ibox">
+          <b>COD Available</b>
+          <p>Cash on Delivery available in <b>Gujarat</b>. For other locations, DM/WhatsApp for confirmation.</p>
+        </div>
+        <div class="ibox">
+          <b>7 Days Exchange</b>
+          <p>Exchange within 7 days for size issues. Product must be unused & in original condition.</p>
+        </div>
+        <div class="ibox">
+          <b>How to Book</b>
+          <p>Click <b>Book Now</b> → send Design No + Size on WhatsApp. We confirm & dispatch.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footerbox">
+        <div>© <span id="year"></span> Veer Design Studio</div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap">
+          <a class="chip" href="#collection">Collection</a>
+          <button class="chip" onclick="openSizeChart()">Size Chart</button>
+          <a class="cta" id="whatsFooter" href="#" target="_blank" rel="noopener">WhatsApp 8140069004</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Size Chart Modal -->
+  <div class="modal" id="sizeModal" role="dialog" aria-modal="true" aria-labelledby="sizeTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="sizeTitle">Size Chart (Inches)</h3>
+        <button class="close" onclick="closeSizeChart()">Close</button>
+      </div>
+      <div class="modal-body">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Size</th>
+                <th>XS</th>
+                <th>S</th>
+                <th>M</th>
+                <th>L</th>
+                <th>XL</th>
+                <th>XXL</th>
+                <th>XXXL</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th style="text-align:left">Bust</th>
+                <td>34</td><td>36</td><td>38</td><td>40</td><td>42</td><td>44</td><td>46</td>
+              </tr>
+              <tr>
+                <th style="text-align:left">Waist</th>
+                <td>30</td><td>32</td><td>34</td><td>36</td><td>38</td><td>40</td><td>42</td>
+              </tr>
+              <tr>
+                <th style="text-align:left">Hip</th>
+                <td>38</td><td>40</td><td>42</td><td>44</td><td>46</td><td>48</td><td>50</td>
+              </tr>
+              <tr>
+                <th style="text-align:left">Shoulder</th>
+                <td>13.5</td><td>14</td><td>14.5</td><td>15</td><td>15.5</td><td>16</td><td>16.5</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">
+          Tip: Measure bust/waist/hip with a measuring tape. If you are between two sizes, choose the bigger size for comfort.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ✅ Edit these once
+    const BRAND = "VEER DESIGN STUDIO";
+    const PHONE = "8140069004";
+    const DEFAULT_PRICE = 1499;
+
+    // Replace these image filenames with your real images (keep in same folder as this HTML)
+    const products = [
+      { id: "01", name: "Design 01", img: "design01.jpg", tag: "Floral purple swing" },
+      { id: "02", name: "Design 02", img: "design02.jpg", tag: "Patchwork flow" },
+      { id: "03", name: "Design 03", img: "design03.jpg", tag: "Blue floral maxi" },
+      { id: "04", name: "Design 04", img: "design04.jpg", tag: "Ivory print maxi" },
+      { id: "05", name: "Design 05", img: "design05.jpg", tag: "Seaside pastel maxi" },
+      { id: "06", name: "Design 06", img: "design06.jpg", tag: "Green traditional print" },
+    ];
+
+    const sizes = ["XS","S","M","L","XL","XXL","XXXL"]; 
+
+    function waLink(message){
+      const text = encodeURIComponent(message);
+      return `https://wa.me/91${PHONE}?text=${text}`;
+    }
+
+    function setWhatsLinks(){
+      const base = `Hi ${BRAND}! I want to book a Diamond Georget Dress. Please share availability.`;
+      document.getElementById('whatsNav').href = waLink(base);
+      document.getElementById('whatsHero').href = waLink(base);
+      document.getElementById('whatsFooter').href = waLink(base);
+    }
+
+    function renderProducts(){
+      const grid = document.getElementById('productGrid');
+      grid.innerHTML = '';
+
+      products.forEach(p => {
+        const card = document.createElement('div');
+        card.className = 'card';
+
+        const thumb = document.createElement('div');
+        thumb.className = 'thumb';
+        thumb.style.backgroundImage = `url('${p.img}')`;
+        thumb.title = `${p.name}`;
+
+        const body = document.createElement('div');
+        body.className = 'card-body';
+
+        const row1 = document.createElement('div');
+        row1.className = 'row';
+        row1.innerHTML = `<div class="title">${p.name}</div><div class="price">₹${DEFAULT_PRICE}</div>`;
+
+        const meta = document.createElement('div');
+        meta.className = 'meta';
+        meta.innerHTML = `${p.tag} • Sizes: XS–XXXL • COD (Gujarat) • 7 Days Exchange`;
+
+        const actions = document.createElement('div');
+        actions.className = 'card-actions';
+
+        const sizeBtn = document.createElement('button');
+        sizeBtn.className = 'mini';
+        sizeBtn.textContent = 'Size Chart';
+        sizeBtn.onclick = openSizeChart;
+
+        const bookBtn = document.createElement('button');
+        bookBtn.className = 'mini primary';
+        bookBtn.textContent = 'Book Now';
+        bookBtn.onclick = () => openBooking(p);
+
+        actions.appendChild(sizeBtn);
+        actions.appendChild(bookBtn);
+
+        body.appendChild(row1);
+        body.appendChild(meta);
+        body.appendChild(actions);
+
+        card.appendChild(thumb);
+        card.appendChild(body);
+
+        grid.appendChild(card);
+      });
+    }
+
+    function openBooking(product){
+      // quick size picker using prompt (simple + fast). You can replace with a fancy popup later.
+      const picked = prompt(`Select size for ${product.name} (type one):\n${sizes.join(' / ')}`, 'M');
+      if(!picked) return;
+      const size = picked.trim().toUpperCase();
+      if(!sizes.includes(size)){
+        alert('Please enter a valid size: ' + sizes.join(', '));
+        return;
+      }
+      const msg = `Hi ${BRAND}!\nI want to book: ${product.name} (Design ${product.id})\nSize: ${size}\nPrice: ₹${DEFAULT_PRICE} / piece\nCOD: Gujarat\nExchange: 7 Days\nPlease confirm availability and next steps.`;
+      window.open(waLink(msg), '_blank');
+    }
+
+    function openSizeChart(){
+      document.getElementById('sizeModal').classList.add('open');
+    }
+    function closeSizeChart(){
+      document.getElementById('sizeModal').classList.remove('open');
+    }
+
+    function setAllPrice(newPrice){
+      // kept for future if you want to change price globally
+      alert(`Price is set to ₹${newPrice} / piece (edit DEFAULT_PRICE in code if needed).`);
+    }
+
+    // Close modal on backdrop click
+    document.getElementById('sizeModal').addEventListener('click', (e)=>{
+      if(e.target.id === 'sizeModal') closeSizeChart();
+    });
+
+    // Init
+    document.getElementById('year').textContent = new Date().getFullYear();
+    setWhatsLinks();
+    renderProducts();
+  </script>
+</body>
+</html>
